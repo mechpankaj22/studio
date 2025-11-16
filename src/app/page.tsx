@@ -13,12 +13,12 @@ export default function Home() {
       {/* Hero Section */}
       <section className="relative h-[80vh] w-full text-white overflow-hidden">
         {/* 
-          Replace 'https://storage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4' 
-          with the path to your custom video file. 
-          For example, if you add a video to your `public` folder, the path would be '/your-video-name.mp4'
+          The video source below points to '/hero-video.mp4'.
+          To use your own video, add it to the 'public' folder in your project's root directory
+          and ensure the filename matches.
         */}
         <video
-          src="https://storage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4"
+          src="/hero-video.mp4"
           autoPlay
           loop
           muted
