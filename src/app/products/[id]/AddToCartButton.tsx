@@ -39,7 +39,7 @@ export default function AddToCartButton({ product }: { product: Product }) {
         onClick={handleWishlistToggle}
         aria-label={isWishlisted ? 'Remove from wishlist' : 'Add to wishlist'}
       >
-        <Heart className={cn('h-5 w-5 text-accent', isWishlisted && 'fill-current')} />
+        <Heart className={cn('h-5 w-5', isWishlisted && 'fill-current text-primary')} />
       </Button>
     </div>
   );

@@ -43,12 +43,12 @@ export default function ProductCard({ product }: ProductCardProps) {
             <Button
               variant="ghost"
               size="icon"
-              className="absolute top-3 right-3 z-10 h-9 w-9 rounded-full bg-background/70 text-accent backdrop-blur-sm transition-colors hover:bg-background"
+              className="absolute top-3 right-3 z-10 h-9 w-9 rounded-full bg-background/70 backdrop-blur-sm transition-colors hover:bg-background"
               onClick={handleWishlistToggle}
               aria-label={isWishlisted ? 'Remove from wishlist' : 'Add to wishlist'}
             >
               <Heart
-                className={cn('h-5 w-5', isWishlisted && 'fill-current text-accent')}
+                className={cn('h-5 w-5', isWishlisted && 'fill-current text-primary')}
               />
             </Button>
           </div>

@@ -53,7 +53,7 @@ export default function VirtualTryOn({ product }: { product: Product }) {
     <Dialog>
       <DialogTrigger asChild>
         <Button variant="outline" className="w-full mt-4">
-          <Sparkles className="mr-2 h-5 w-5 text-accent" />
+          <Sparkles className="mr-2 h-5 w-5" />
           Virtual Try-On
         </Button>
       </DialogTrigger>

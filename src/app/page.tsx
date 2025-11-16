@@ -33,7 +33,7 @@ export default function Home() {
           <p className="mt-4 max-w-2xl text-lg md:text-xl text-gray-200">
             Discover a world where timeless elegance meets contemporary design. Each piece is a masterpiece of craftsmanship.
           </p>
-          <Button asChild size="lg" className="mt-8 bg-accent text-accent-foreground hover:bg-accent/90">
+          <Button asChild size="lg" className="mt-8 bg-primary text-primary-foreground hover:bg-primary/90">
             <Link href="/products">
               Explore Collection <ArrowRight className="ml-2" />
             </Link>
