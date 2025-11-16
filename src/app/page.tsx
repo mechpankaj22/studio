@@ -1,22 +1,21 @@
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
-import ProductCard from '@/components/ProductCard';
-import { products } from '@/lib/products';
-import PersonalizedRecommendations from '@/components/PersonalizedRecommendations';
 import { ArrowRight } from 'lucide-react';
+import Image from 'next/image';
+import { PlaceHolderImages } from '@/lib/placeholder-images';
 
 export default function Home() {
-  const featuredProducts = products.slice(0, 3);
+
+  const galleryImages = [
+    PlaceHolderImages.find(img => img.id === 'product-1b'),
+    PlaceHolderImages.find(img => img.id === 'product-2c'),
+    PlaceHolderImages.find(img => img.id === 'product-3b'),
+  ].filter(Boolean);
 
   return (
     <div className="flex flex-col">
       {/* Hero Section */}
       <section className="relative h-[80vh] w-full text-white overflow-hidden">
-        {/* 
-          The video source below points to '/one.mp4'.
-          To use your own video, add it to the 'public' folder in your project's root directory
-          and ensure the filename matches.
-        */}
         <video
           src="/one.mp4"
           autoPlay
@@ -41,37 +40,48 @@ export default function Home() {
         </div>
       </section>
       
-      {/* Featured Products */}
+      {/* Brand Showcase Section */}
       <section className="py-16 md:py-24 bg-background">
         <div className="container mx-auto px-4">
-          <h2 className="font-headline text-3xl md:text-4xl text-center font-bold mb-12">
-            Featured Collection
-          </h2>
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-            {featuredProducts.map((product) => (
-              <ProductCard key={product.id} product={product} />
-            ))}
+          <div className="text-center mb-12">
+            <h2 className="font-headline text-3xl md:text-4xl font-bold">Our Philosophy</h2>
+            <p className="mt-4 text-lg text-muted-foreground max-w-3xl mx-auto">
+              We believe in the power of detail and the pursuit of perfection. Our creations are more than accessories; they are an extension of your unique story, crafted to last a lifetime.
+            </p>
           </div>
-          <div className="text-center mt-12">
-            <Button asChild variant="outline">
-              <Link href="/products">View All Products</Link>
-            </Button>
+          
+          <div className="grid md:grid-cols-3 gap-8 items-center text-center">
+            <div className="flex flex-col items-center">
+              <div className="relative w-full aspect-square overflow-hidden rounded-lg mb-4">
+                {galleryImages[0] && (
+                  <Image src={galleryImages[0].imageUrl} alt="Craftsmanship detail" fill className="object-cover" data-ai-hint={galleryImages[0].imageHint}/>
+                )}
+              </div>
+              <h3 className="font-headline text-xl font-semibold">Exquisite Craftsmanship</h3>
+              <p className="text-muted-foreground mt-2">Every stitch and seam is meticulously executed by our master artisans.</p>
+            </div>
+             <div className="flex flex-col items-center">
+              <div className="relative w-full aspect-square overflow-hidden rounded-lg mb-4">
+                 {galleryImages[1] && (
+                  <Image src={galleryImages[1].imageUrl} alt="Timeless design" fill className="object-cover" data-ai-hint={galleryImages[1].imageHint}/>
+                )}
+              </div>
+              <h3 className="font-headline text-xl font-semibold">Timeless Design</h3>
+              <p className="text-muted-foreground mt-2">Styles that transcend seasons, blending classic forms with modern sensibility.</p>
+            </div>
+             <div className="flex flex-col items-center">
+              <div className="relative w-full aspect-square overflow-hidden rounded-lg mb-4">
+                 {galleryImages[2] && (
+                  <Image src={galleryImages[2].imageUrl} alt="Lasting materials" fill className="object-cover" data-ai-hint={galleryImages[2].imageHint}/>
+                )}
+              </div>
+              <h3 className="font-headline text-xl font-semibold">Finest Materials</h3>
+              <p className="text-muted-foreground mt-2">Sourcing only the most supple leathers and premium hardware.</p>
+            </div>
           </div>
         </div>
       </section>
 
-      {/* Personalized Recommendations */}
-      <section className="py-16 md:py-24 bg-secondary/50">
-        <div className="container mx-auto px-4">
-           <h2 className="font-headline text-3xl md:text-4xl text-center font-bold mb-4">
-            Your Personal Stylist
-          </h2>
-          <p className="text-center text-muted-foreground max-w-2xl mx-auto mb-12">
-            Let our AI-powered stylist find the perfect handbag to complement your unique style. Describe your preferences below to get started.
-          </p>
-          <PersonalizedRecommendations />
-        </div>
-      </section>
     </div>
   );
 }
