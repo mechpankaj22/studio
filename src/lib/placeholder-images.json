@@ -1,3 +1,106 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero",
+      "description": "Elegant woman holding a luxury handbag in a chic urban setting.",
+      "imageUrl": "https://images.unsplash.com/photo-1562572159-4efc207f5aff?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxmYXNoaW9uJTIwbW9kZWx8ZW58MHx8fHwxNzYzMjQ2MTk0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fashion model"
+    },
+    {
+      "id": "product-1a",
+      "description": "Front view of the 'La Luna' handbag.",
+      "imageUrl": "https://images.unsplash.com/photo-1598099947145-e85739e7ca28?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxoYW5kYmFnJTIwbGVhdGhlcnxlbnwwfHx8fDE3NjMyNzk2MzN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "handbag leather"
+    },
+    {
+      "id": "product-1b",
+      "description": "Side view of the 'La Luna' handbag.",
+      "imageUrl": "https://images.unsplash.com/photo-1758676171993-5571bbe7a0f8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxoYW5kYmFnJTIwZGV0YWlsfGVufDB8fHx8MTc2MzIyMDE3M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "handbag detail"
+    },
+    {
+      "id": "product-1c",
+      "description": "Interior view of the 'La Luna' handbag.",
+      "imageUrl": "https://images.unsplash.com/photo-1530411554903-7e745b9f1f6d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxoYW5kYmFnJTIwaW50ZXJpb3J8ZW58MHx8fHwxNzYzMjc5NjMzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "handbag interior"
+    },
+    {
+      "id": "product-2a",
+      "description": "Front view of the 'Seraphina' clutch.",
+      "imageUrl": "https://images.unsplash.com/photo-1761646238287-3a278ecc0c86?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxjbHV0Y2glMjBldmVuaW5nfGVufDB8fHx8MTc2MzI3OTYzM3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "clutch evening"
+    },
+    {
+      "id": "product-2b",
+      "description": "Detail view of the 'Seraphina' clutch clasp.",
+      "imageUrl": "https://images.unsplash.com/photo-1638730558975-213bd472ae5a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Y2x1dGNoJTIwZGV0YWlsfGVufDB8fHx8MTc2MzI3OTYzM3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "clutch detail"
+    },
+    {
+      "id": "product-2c",
+      "description": "Model holding the 'Seraphina' clutch.",
+      "imageUrl": "https://images.unsplash.com/photo-1578632292335-df3abbb0d586?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxmYXNoaW9uJTIwbW9kZWx8ZW58MHx8fHwxNzYzMjQ2MTk0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fashion model"
+    },
+    {
+      "id": "product-3a",
+      "description": "Front view of the 'Orion' tote bag.",
+      "imageUrl": "https://images.unsplash.com/photo-1544816155-12df9643f363?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHx0b3RlJTIwYmFnfGVufDB8fHx8MTc2MzIwMTYxMHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "tote bag"
+    },
+    {
+      "id": "product-3b",
+      "description": "Lifestyle image of the 'Orion' tote bag.",
+      "imageUrl": "https://images.unsplash.com/photo-1633002710901-0b614ae8cb84?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxsaWZlc3R5bGUlMjBmYXNoaW9ufGVufDB8fHx8MTc2MzI3OTYzM3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "lifestyle fashion"
+    },
+    {
+      "id": "product-3c",
+      "description": "Close up on the material of the 'Orion' tote bag.",
+      "imageUrl": "https://images.unsplash.com/photo-1528459105426-b9548367069b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxsZWF0aGVyJTIwdGV4dHVyZXxlbnwwfHx8fDE3NjMyNzk2MzN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "leather texture"
+    },
+    {
+      "id": "product-4a",
+      "description": "The 'Elysian' wallet in soft leather.",
+      "imageUrl": "https://images.unsplash.com/photo-1512414947060-048d53abb081?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxsZWF0aGVyJTIwd2FsbGV0fGVufDB8fHx8MTc2MzI0MzQ0MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "leather wallet"
+    },
+    {
+      "id": "product-4b",
+      "description": "Open view of the 'Elysian' wallet showing card slots.",
+      "imageUrl": "https://images.unsplash.com/photo-1585401586477-2a671e1cae4e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHx3YWxsZXQlMjBpbnRlcmlvcnxlbnwwfHx8fDE3NjMyNzk2MzN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "wallet interior"
+    },
+    {
+      "id": "product-5a",
+      "description": "The 'Solstice' crossbody bag.",
+      "imageUrl": "https://images.unsplash.com/photo-1709899504137-575171b3258d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxjcm9zc2JvZHklMjBiYWd8ZW58MHx8fHwxNzYzMjIwMTczfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "crossbody bag"
+    },
+    {
+      "id": "product-5b",
+      "description": "Model wearing the 'Solstice' crossbody bag.",
+      "imageUrl": "https://images.unsplash.com/photo-1532332248682-206cc786359f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c3RyZWV0JTIwc3R5bGV8ZW58MHx8fHwxNzYzMjE0MzQ5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "street style"
+    },
+    {
+      "id": "product-6a",
+      "description": "The 'Aura' silk scarf with intricate patterns.",
+      "imageUrl": "https://images.unsplash.com/photo-1558600333-fd674768ae04?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxzaWxrJTIwc2NhcmZ8ZW58MHx8fHwxNzYzMjI3Mjc3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "silk scarf"
+    },
+    {
+      "id": "product-6b",
+      "description": "Close-up of the 'Aura' silk scarf's texture.",
+      "imageUrl": "https://images.unsplash.com/photo-1701964619752-61d7dc87f29a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxmYWJyaWMlMjBwYXR0ZXJufGVufDB8fHx8MTc2MzI2NTYwNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fabric pattern"
+    },
+    {
+      "id": "user-placeholder",
+      "description": "Placeholder image for user photo upload.",
+      "imageUrl": "https://images.unsplash.com/photo-1521119989659-a83eee488004?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjMyNTYwOTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person portrait"
+    }
+  ]
 }
