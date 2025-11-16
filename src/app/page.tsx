@@ -13,12 +13,12 @@ export default function Home() {
       {/* Hero Section */}
       <section className="relative h-[80vh] w-full text-white overflow-hidden">
         {/* 
-          The video source below points to '/hero-video.mp4'.
+          The video source below points to '/one.mp4'.
           To use your own video, add it to the 'public' folder in your project's root directory
           and ensure the filename matches.
         */}
         <video
-          src="/hero-video.mp4"
+          src="/one.mp4"
           autoPlay
           loop
           muted
