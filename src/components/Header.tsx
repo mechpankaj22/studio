@@ -39,7 +39,7 @@ export default function Header() {
     )}>
       <div className="container mx-auto flex h-20 items-center justify-between px-4">
         <Link href="/" className="flex items-center gap-2">
-          <Image src="/logo.svg" alt="Narni logo" width={100} height={40} className="h-10 w-auto" />
+          <Image src="/logo.png" alt="Narni logo" width={100} height={40} className="h-10 w-auto" />
         </Link>
         <nav className="hidden md:flex items-center gap-6">
           {navLinks.map((link) => (
