@@ -1,3 +1,4 @@
+
 "use client";
 
 import type { Product } from '@/lib/types';
@@ -11,11 +12,17 @@ interface WishlistContextType {
   isInWishlist: (productId: string) => boolean;
 }
 
+type ToastInfo = {
+  type: 'added' | 'removed';
+  productName: string;
+} | null;
+
 const WishlistContext = createContext<WishlistContextType | undefined>(undefined);
 
 export function WishlistProvider({ children }: { children: ReactNode }) {
   const [wishlist, setWishlist] = useState<Product[]>([]);
   const { toast } = useToast();
+  const [toastInfo, setToastInfo] = useState<ToastInfo>(null);
 
   useEffect(() => {
     try {
@@ -27,6 +34,23 @@ export function WishlistProvider({ children }: { children: ReactNode }) {
       console.error("Failed to load wishlist from localStorage", error);
     }
   }, []);
+
+  useEffect(() => {
+    if (toastInfo) {
+      if (toastInfo.type === 'added') {
+        toast({
+          title: "Added to Wishlist",
+          description: `${toastInfo.productName} has been added to your wishlist.`,
+        });
+      } else if (toastInfo.type === 'removed') {
+         toast({
+          title: "Removed from Wishlist",
+          description: `${toastInfo.productName} has been removed from your wishlist.`,
+        });
+      }
+      setToastInfo(null);
+    }
+  }, [toastInfo, toast]);
 
   const updateLocalStorage = (updatedWishlist: Product[]) => {
     try {
@@ -43,13 +67,10 @@ export function WishlistProvider({ children }: { children: ReactNode }) {
       }
       const newWishlist = [...prev, product];
       updateLocalStorage(newWishlist);
-      toast({
-        title: "Added to Wishlist",
-        description: `${product.name} has been added to your wishlist.`,
-      });
+      setToastInfo({type: 'added', productName: product.name});
       return newWishlist;
     });
-  }, [toast]);
+  }, []);
 
   const removeFromWishlist = useCallback((productId: string) => {
     setWishlist((prev) => {
@@ -57,14 +78,11 @@ export function WishlistProvider({ children }: { children: ReactNode }) {
       const newWishlist = prev.filter((p) => p.id !== productId);
       updateLocalStorage(newWishlist);
       if (productToRemove) {
-        toast({
-          title: "Removed from Wishlist",
-          description: `${productToRemove.name} has been removed from your wishlist.`,
-        });
+        setToastInfo({type: 'removed', productName: productToRemove.name});
       }
       return newWishlist;
     });
-  }, [toast]);
+  }, []);
 
   const isInWishlist = useCallback((productId: string) => {
     return wishlist.some((p) => p.id === productId);
