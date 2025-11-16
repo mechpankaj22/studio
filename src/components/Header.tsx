@@ -7,6 +7,7 @@ import { Button } from './ui/button';
 import { usePathname } from 'next/navigation';
 import { cn } from '@/lib/utils';
 import { useState, useEffect } from 'react';
+import Image from 'next/image';
 
 const navLinks = [
   { href: '/products', label: 'Products' },
@@ -37,8 +38,8 @@ export default function Header() {
       headerTextColor
     )}>
       <div className="container mx-auto flex h-20 items-center justify-between px-4">
-        <Link href="/" className="text-2xl font-headline font-bold tracking-wider hover:text-accent transition-colors">
-          Narni
+        <Link href="/" className="flex items-center gap-2">
+          <Image src="/logo.svg" alt="Narni logo" width={100} height={40} className="h-10 w-auto" />
         </Link>
         <nav className="hidden md:flex items-center gap-6">
           {navLinks.map((link) => (
