@@ -27,11 +27,14 @@ export default function Header() {
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
+  const isHome = pathname === '/';
+  const headerTextColor = isHome && !isScrolled ? 'text-white' : 'text-foreground';
+
   return (
     <header className={cn(
       "sticky top-0 z-50 w-full transition-all duration-300",
       isScrolled ? "bg-background/80 backdrop-blur-sm shadow-md" : "bg-transparent",
-      pathname === '/' ? 'text-white' : 'text-foreground'
+      headerTextColor
     )}>
       <div className="container mx-auto flex h-20 items-center justify-between px-4">
         <Link href="/" className="text-2xl font-headline font-bold tracking-wider hover:text-accent transition-colors">
@@ -44,7 +47,8 @@ export default function Header() {
               href={link.href}
               className={cn(
                 "text-sm font-medium transition-colors hover:text-accent",
-                pathname === link.href ? (pathname === '/' ? 'text-accent' : 'text-primary') : (pathname === '/' ? 'text-gray-200' : 'text-muted-foreground'),
+                pathname === link.href ? 'text-primary' : 'text-muted-foreground',
+                 isHome && !isScrolled && pathname !== link.href && 'text-gray-200'
               )}
             >
               {link.label}
@@ -52,7 +56,7 @@ export default function Header() {
           ))}
         </nav>
         <div className="flex items-center gap-4">
-          <Button asChild variant="ghost" size="icon" className={cn("relative hover:bg-accent/20", pathname === '/' ? 'hover:text-accent' : 'hover:text-primary')}>
+          <Button asChild variant="ghost" size="icon" className={cn("relative hover:bg-accent/20", isHome && !isScrolled ? 'hover:text-accent' : 'hover:text-primary')}>
             <Link href="/wishlist">
               <Heart className="h-5 w-5 fill-current text-accent" />
               {wishlist.length > 0 && (
@@ -63,13 +67,13 @@ export default function Header() {
               <span className="sr-only">Wishlist</span>
             </Link>
           </Button>
-          <Button asChild variant="ghost" size="icon" className={cn("hover:bg-accent/20", pathname === '/' ? 'hover:text-accent' : 'hover:text-primary')}>
+          <Button asChild variant="ghost" size="icon" className={cn("hover:bg-accent/20", isHome && !isScrolled ? 'hover:text-accent' : 'hover:text-primary')}>
              <Link href="/checkout">
               <ShoppingBag className="h-5 w-5" />
               <span className="sr-only">Shopping Bag</span>
             </Link>
           </Button>
-          <Button variant="ghost" size="icon" className={cn("hidden md:inline-flex hover:bg-accent/20", pathname === '/' ? 'hover:text-accent' : 'hover:text-primary')}>
+          <Button variant="ghost" size="icon" className={cn("hidden md:inline-flex hover:bg-accent/20", isHome && !isScrolled ? 'hover:text-accent' : 'hover:text-primary')}>
             <User className="h-5 w-5" />
             <span className="sr-only">Account</span>
           </Button>
