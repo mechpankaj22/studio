@@ -26,7 +26,7 @@ export function WishlistProvider({ children }: { children: ReactNode }) {
 
   useEffect(() => {
     try {
-      const savedWishlist = localStorage.getItem('narni-wishlist');
+      const savedWishlist = localStorage.getItem('NARNI-wishlist');
       if (savedWishlist) {
         setWishlist(JSON.parse(savedWishlist));
       }
@@ -54,7 +54,7 @@ export function WishlistProvider({ children }: { children: ReactNode }) {
 
   const updateLocalStorage = (updatedWishlist: Product[]) => {
     try {
-      localStorage.setItem('narni-wishlist', JSON.stringify(updatedWishlist));
+      localStorage.setItem('NARNI-wishlist', JSON.stringify(updatedWishlist));
     } catch (error) {
       console.error("Failed to save wishlist to localStorage", error);
     }

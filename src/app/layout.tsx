@@ -6,7 +6,7 @@ import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 
 export const metadata: Metadata = {
-  title: 'Narni',
+  title: 'NARNI',
   description: 'Luxury Handbags and Accessories',
 };
 

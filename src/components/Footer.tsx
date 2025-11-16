@@ -8,9 +8,9 @@ export default function Footer() {
         <div className="flex flex-col md:flex-row justify-between items-center">
           <div className="text-center md:text-left mb-4 md:mb-0">
             <Link href="/" className="text-xl font-headline font-bold tracking-wider hover:text-primary transition-colors">
-              Narni
+              NARNI
             </Link>
-            <p className="text-sm text-muted-foreground mt-1">© {new Date().getFullYear()} Narni. All Rights Reserved.</p>
+            <p className="text-sm text-muted-foreground mt-1">© {new Date().getFullYear()} NARNI. All Rights Reserved.</p>
           </div>
           <div className="flex items-center space-x-4">
             <Link href="#" className="text-muted-foreground hover:text-primary transition-colors">
